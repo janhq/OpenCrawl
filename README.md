@@ -55,8 +55,8 @@ Or install from source:
 
 ```bash
 # Clone the repository
-git clone https://github.com/menloresearch/opencrawl.git
-cd opencrawl
+git clone https://github.com/janhq/OpenCrawl.git
+cd OpenCrawl
 
 # Install the package
 pip install -e .

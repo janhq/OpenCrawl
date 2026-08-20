@@ -7,7 +7,7 @@ setup(
     description="Integrated website crawler and content analysis library",
     author="OpenCrawl Team",
     author_email="info@opencrawl.org",
-    url="https://github.com/opencrawl/opencrawl",
+    url="https://github.com/janhq/OpenCrawl",
     packages=find_packages(),
     classifiers=[
         "Development Status :: 3 - Alpha",
